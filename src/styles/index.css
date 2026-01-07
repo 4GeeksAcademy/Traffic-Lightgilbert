@@ -1,11 +1,50 @@
-/* 
+body {
+  display: flex;            
+  justify-content: center; 
+  align-items: center;     
+  height: 60vh;
+}
+  
 
-    You can write your own styles here...
+div.traffic-light {
+    background-color: black;
+    width: 100px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 10px;
     
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
 
-*/
+}
+
+div.light{
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 10px auto;
+  opacity: 0.3;
+  cursor: pointer;
+}
+.light:hover {
+  opacity: 1;                  
+  box-shadow: 0 0 15px white;  
+  cursor: pointer;             
+}
+div.light.red{
+  background-color: red;
+}
+
+
+div.light.yellow{
+  background-color: yellow;
+}
+
+div.light.green{
+  background-color: green;
+}
+}
+div.light.yellow{
+
+}
+div.light.green{
+
+}
