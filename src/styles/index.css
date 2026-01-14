@@ -4,19 +4,16 @@ body {
   align-items: center;     
   height: 60vh;
 }
-  
 
 div.traffic-light {
-    background-color: black;
-    width: 100px;
-    height: 300px;
-    padding: 20px;
-    border-radius: 10px;
-    
-
+  background-color: black;
+  width: 100px;
+  height: 300px;
+  padding: 20px;
+  border-radius: 10px;
 }
 
-div.light{
+div.light {
   width: 90px;
   height: 90px;
   border-radius: 50%;
@@ -24,27 +21,26 @@ div.light{
   opacity: 0.3;
   cursor: pointer;
 }
+
 .light:hover {
   opacity: 1;                  
   box-shadow: 0 0 15px white;  
   cursor: pointer;             
 }
-div.light.red{
+
+.light.active {
+  opacity: 1;
+  box-shadow: 0 0 15px white;
+}
+
+div.light.red {
   background-color: red;
 }
 
-
-div.light.yellow{
+div.light.yellow {
   background-color: yellow;
 }
 
-div.light.green{
+div.light.green {
   background-color: green;
-}
-}
-div.light.yellow{
-
-}
-div.light.green{
-
 }
